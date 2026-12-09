@@ -3,6 +3,13 @@ package Pertemuan14;
 import java.util.Scanner;
 
 public class Kafe26 {
+    public static void main(String[] args) {
+        Menu();
+        Menu();
+        Menu();
+        int total = jumlahMenu();
+        System.out.println("Jumlah menu tersedia: " + total);
+    }
     public static void Menu() {
         System.out.println("===== MENU RESTO KAFE =====");
         System.out.println("1. Kopi Hitam - Rp 15,000");
@@ -17,13 +24,5 @@ public class Kafe26 {
 
     public static int jumlahMenu() {
         return 6;
-    }
-
-    public static void main(String[] args) {
-        Menu();
-        Menu();
-        Menu();
-        int total = jumlahMenu();
-        System.out.println("Jumlah menu tersedia: " + total);
     }
 }
