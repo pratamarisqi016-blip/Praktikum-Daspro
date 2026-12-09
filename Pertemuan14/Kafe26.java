@@ -1,5 +1,7 @@
 package Pertemuan14;
+
 import java.util.Scanner;
+
 public class Kafe26 {
     public static void Menu() {
         System.out.println("===== MENU RESTO KAFE =====");
@@ -12,7 +14,14 @@ public class Kafe26 {
         System.out.println("==========================");
         System.out.println("Silakan pilih menu yang Anda inginkan.");
     }
+
+    public static int jumlahMenu() {
+        return 6;
+    }
+
     public static void main(String[] args) {
         Menu();
+        int total = jumlahMenu();
+        System.out.println("Jumlah menu tersedia: " + total);
     }
 }
