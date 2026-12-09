@@ -19,7 +19,7 @@ public class HitungBalok26 {
         vol = p * l * t;
         System.out.println("Volume balok adalah " + vol);
 
-        input.close
+        input.close();
 
     }
 }
