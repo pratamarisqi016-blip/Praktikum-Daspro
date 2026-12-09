@@ -20,7 +20,12 @@ public class Kafe26 {
         System.out.println("==========================");
         System.out.println("Silakan pilih menu yang Anda inginkan.");
     }
+    public static int hitungTotalHarga26 (int pilihMenu, int banyakItem) {
+        int[] hargaItems = {15000, 20000, 22000, 12000, 10000, 18000};
 
+        int hargaTotal = hargaItems[pilihMenu - 1] * banyakItem;
+        return hargaTotal;
+    }
     public static void main(String[] args) {
         Scanner sc = new Scanner (System.in);
 
@@ -30,6 +35,16 @@ public class Kafe26 {
         boolean isMember = sc.nextLine().equalsIgnoreCase("y");
         System.out.print("Jam kunjung (0-23) : ");
         int jam = sc.nextInt();
+
+        Menu ("Andi", true, 15);
+
+        System.out.print("Masukkan nomor menu yang ingin Anda pesan : ");
+
+        int pilihMenu = sc.nextInt();
+        System.out.print("Masukkan jumlah item yang ingin dipesan : ");
+        int banyakItem = sc.nextInt();
+        int totalBayar = hitungTotalHarga26(pilihMenu, banyakItem);
+        System.out.println("Total harga untuk pesanan Anda : Rp" + totalBayar);
 
         Menu (nama, isMember, jam);
     }
