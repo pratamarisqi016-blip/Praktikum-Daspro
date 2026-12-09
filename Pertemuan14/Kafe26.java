@@ -21,6 +21,8 @@ public class Kafe26 {
 
     public static void main(String[] args) {
         Menu();
+        Menu();
+        Menu();
         int total = jumlahMenu();
         System.out.println("Jumlah menu tersedia: " + total);
     }
